@@ -11,3 +11,40 @@ code {
   font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
     monospace;
 }
+#supportHero {
+  background-color: rgb(222, 222, 227);
+  padding: 40px 0;
+}
+
+#supportp {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin: 0 150px;
+}
+
+#supportHero h1 {
+  font-size: 50px;
+  margin: 0;
+}
+
+#supportHero input {
+  width: 100%;
+  padding: 20px 50px;
+  border-radius: 5px;
+  font-size: 20px;
+  box-sizing: border-box;
+  border: none;
+  outline: none;
+}
+
+#supportHero .input-container {
+  margin: 30px 150px 0;
+}
+#supportp button {
+background-color: rgb(57, 125, 208);
+color:white;
+width:100px;
+padding:10px;
+font-size: 16px;
+}
